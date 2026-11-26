@@ -1,3 +1,5 @@
+> **2026-11-27 项目最终实验更新：** [B424/B425 技术成果、架构与量化证据](docs/B425_final/README.md)
+
 # SO-ARM101 Embodied Intelligence
 
 ## SO-ARM101 具身智能机器人操作系统
